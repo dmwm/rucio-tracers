@@ -17,7 +17,7 @@ import (
 	"time"
 
 	// stomp library
-	"github.com/go-stomp/stomp"
+	"github.com/go-stomp/stomp/v3"
 	// prometheus apis
 	"github.com/prometheus/client_golang/prometheus"
 	"github.com/prometheus/client_golang/prometheus/promauto"
