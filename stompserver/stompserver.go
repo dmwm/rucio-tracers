@@ -15,14 +15,12 @@ import (
 	"log"
 	"net/http"
 
-	// load-balanced stomp manager
-	lbstomp "github.com/vkuznet/lb-stomp"
 	// prometheus apis
 	"github.com/prometheus/client_golang/prometheus/promhttp"
 )
 
 // stompMgr defines the stomp manager for the producer.
-var stompMgr *lbstomp.StompManager
+var stompMgr *StompManager
 
 // httpServer complementary http server to serve the metrics
 func httpServer(addr string) {
