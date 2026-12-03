@@ -120,7 +120,7 @@ func DSConsumer(msg *stomp.Message, topic string) (string, []string, string, str
 	} else {
 		return "", nil, "", "", 0, "", errors.New("No Lfn found")
 	}
-	if strings.ToLower(rec.ServerSite) != "unknown" || len(rec.ServerSite) > 0 {
+	if strings.ToLower(rec.ServerSite) != "unknown" && len(rec.ServerSite) > 0 {
 		if s, ok := Sitemap[rec.ServerSite]; ok {
 			site = s
 		} else {
